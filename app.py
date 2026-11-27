@@ -21,6 +21,7 @@ local_css("style/style.css")
 
 # --- LOAD ASSETS ---
 lottie_coding = load_lottieurl("https://assets9.lottiefiles.com/packages/lf20_w51pcehl.json")
+# Caricamento delle immagini dei progetti dal repository locale usando percorsi relativi
 img_vba_automation = Image.open("images/vba-automation.png").resize((800, 500))
 img_sales_dashboard = Image.open("images/sales-dashboard.png").resize((800, 500))
 
