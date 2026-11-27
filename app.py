@@ -87,6 +87,7 @@ with st.container():
     st.header("Get In Touch With Me!")
     st.write("##")
 
+    # Verifica e integrazione del form di contatto
     contact_form = """
     <form action="https://formsubmit.co/tirocinante@ecohmedia.com" method="POST">
         <input type="hidden" name="_captcha" value="false">
