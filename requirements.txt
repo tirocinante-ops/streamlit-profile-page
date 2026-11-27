@@ -1,4 +1,4 @@
-streamlit_lottie
-streamlit
-requests
-Pillow
+streamlit==1.35.0
+streamlit-lottie==0.0.5
+requests==2.31.0
+Pillow==10.3.0
