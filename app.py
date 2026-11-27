@@ -34,6 +34,7 @@ with st.container():
 # --- WHAT I DO ---
 with st.container():
     st.write("---")
+    # Suddivisione della sezione in due colonne: descrizione testuale a sinistra e animazione Lottie a destra
     left_column, right_column = st.columns(2)
     with left_column:
         st.header("What I do")
