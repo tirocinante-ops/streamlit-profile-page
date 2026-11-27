@@ -21,8 +21,8 @@ local_css("style/style.css")
 
 # --- LOAD ASSETS ---
 lottie_coding = load_lottieurl("https://assets9.lottiefiles.com/packages/lf20_w51pcehl.json")
-img_contact_form = Image.open("images/yt_contact_form.png")
-img_lottie_animation = Image.open("images/yt_lottie_animation.png")
+img_vba_automation = Image.open("images/vba-automation.png").resize((800, 500))
+img_sales_dashboard = Image.open("images/sales-dashboard.png").resize((800, 500))
 
 # --- HEADER SECTION ---
 with st.container():
@@ -55,30 +55,30 @@ with st.container():
     st.write("##")
     image_column, text_column = st.columns((1, 2))
     with image_column:
-        st.image(img_lottie_animation)
+        st.image(img_sales_dashboard)
     with text_column:
-        st.subheader("Integrate Lottie Animations Inside Your Streamlit App")
+        st.subheader("Automated Sales Dashboard in Python")
         st.write(
             """
-            Learn how to use Lottie Files in Streamlit!
-            In thi tutorial, I'LL show you exactly how to do it!
+            Developed an interactive dashboard using Streamlit and Pandas to track monthly sales performance, 
+            automating data ingestion and report generation for business stakeholders.
             """
         )
-        st.markdown("[Watch Video...](https://youtu.be/TXS0itGoINE)")
+        st.markdown("[View on GitHub >](https://github.com/tirocinante-ops)")
 
 with st.container():
     image_column, text_column = st.columns((1, 2))
     with image_column:
-        st.image(img_contact_form)
+        st.image(img_vba_automation)
     with text_column:
-        st.subheader("Integrate Lottie Animations Inside Your Streamlit App")
+        st.subheader("VBA Data Processing Automation Tool")
         st.write(
             """
-            Want to add a contact form to your Streamlit website?
-            In thi tutorial, I'LL show you exactly how to do it!
+            Created custom Excel VBA macros to clean, transform, and merge large datasets automatically, 
+            reducing manual reporting time by over 50% in business operations.
             """
         )
-        st.markdown("[Watch Video...](https://youtu.be/TXS0itGoINE)")
+        st.markdown("[View on GitHub >](https://github.com/tirocinante-ops)")
 
 # --- CONTACT ---
 with st.container():
