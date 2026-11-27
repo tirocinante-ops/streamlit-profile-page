@@ -29,7 +29,7 @@ with st.container():
     st.subheader("Hi, I am Samuele Rosica :wave:")
     st.title("A Data Analyst From Italy")
     st.write("I am passionate about finding ways to use Python and VBA to be more efficient and effective in business settings.")
-    st.write("[Learn More >](https://pythonandvba.com)")
+    st.write("[Learn More >](https://github.com/tirocinante-ops)")
 
 # --- WHAT I DO ---
 with st.container():
