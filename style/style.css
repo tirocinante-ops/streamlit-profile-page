@@ -1,37 +1,62 @@
-/* CSS Snippet from W3schools: https://www.w3schools.com/howto/howto_css_contact_form.asp */
+/* --- MODERN PORTFOLIO CUSTOM STYLING --- */
+
+/* Global container adjustments */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
 
 /* Allinea verticalmente al centro il contenuto delle colonne affiancate */
 [data-testid="stHorizontalBlock"] {
     align-items: center;
 }
 
-/* Style inputs with type="text", select elements and textareas */
-input[type=message], input[type=email], input[type=text], textarea {
-  width: 100%; /* Full width */
-  padding: 12px; /* Some padding */ 
-  border: 1px solid #ccc; /* Gray border */
-  border-radius: 4px; /* Rounded borders */
-  box-sizing: border-box; /* Make sure that padding and width stays in place */
-  margin-top: 6px; /* Add a top margin */
-  margin-bottom: 16px; /* Bottom margin */
-  resize: vertical /* Allow the user to vertically resize the textarea (not horizontally) */
+/* Headings enhancement */
+h1, h2, h3 {
+    letter-spacing: -0.025em;
+    font-weight: 700;
 }
 
-/* Style the submit button with a specific background color etc */
+/* Style inputs with type="text", select elements and textareas */
+input[type=message], input[type=email], input[type=text], textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background-color: #f8fafc;
+  box-sizing: border-box;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: all 0.2s ease-in-out;
+  resize: vertical;
+}
+
+input[type=message]:focus, input[type=email]:focus, input[type=text]:focus, textarea:focus {
+  outline: none;
+  border-color: #04AA6D;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(4, 170, 109, 0.15);
+}
+
+/* Style the submit button with a specific background color and hover effect */
 button[type=submit] {
   background-color: #04AA6D;
   color: white;
-  padding: 12px 20px;
+  padding: 12px 24px;
   border: none;
-  border-radius: 4px;
+  border-radius: 8px;
+  font-weight: 600;
   cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  width: 100%;
 }
 
-/* When moving the mouse over the submit button, add a darker green color */
 button[type=submit]:hover {
-  background-color: #45a049;
+  background-color: #038e5b;
+  transform: translateY(-1px);
 }
-
 
 /* Hide Streamlit Branding */
 #MainMenu {visibility: hidden;}
