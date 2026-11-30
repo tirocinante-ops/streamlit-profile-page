@@ -50,6 +50,29 @@ with st.container():
     with right_column:
         st_lottie(lottie_coding, height=300, key="coding")
 
+# --- SKILLS SECTION ---
+with st.container():
+    st.write("---")
+    st.header("My Skills & Expertise")
+    st.write("##")
+    
+    col1, col2, col3 = st.columns(3)
+    with col1:
+        st.subheader("Python & Data Analysis")
+        st.write("- Pandas, NumPy, Streamlit")
+        st.write("- Data Cleaning & EDA")
+        st.write("- Automated Reporting")
+    with col2:
+        st.subheader("Automation & VBA")
+        st.write("- Excel VBA Macros")
+        st.write("- Workflow Automation")
+        st.write("- Data Transformation")
+    with col3:
+        st.subheader("Tools & Version Control")
+        st.write("- Git & GitHub")
+        st.write("- VS Code")
+        st.write("- SQL & Databases")
+
 # --- PROJECTS ---
 with st.container():
     st.write("---")
