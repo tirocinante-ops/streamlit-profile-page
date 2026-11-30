@@ -29,7 +29,7 @@ img_sales_dashboard = Image.open("images/sales-dashboard.png").resize((800, 500)
 # --- HEADER SECTION ---
 with st.container():
     st.subheader("Hi, I am Samuele Rosica :wave:")
-    st.title("A Data Analyst From Italy")
+    st.title("A Passionate Data Analyst & Developer From Italy")
     st.write("I am passionate about finding ways to use Python and VBA to be more efficient and effective in business settings.")
     st.write("[Learn More >](https://github.com/tirocinante-ops)")
 
