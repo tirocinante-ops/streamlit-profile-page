@@ -90,6 +90,8 @@ Deploy for free on [Streamlit Community Cloud](https://streamlit.io/cloud):
 
 Your app will be live at a `your-app.streamlit.app` URL.
 
+My app will be live at: https://app-profile-page-gdztzamwkb7xstzinbcvzo.streamlit.app/
+
 ## 📄 License
 
 This project is open source and available under the [MIT License](LICENSE).
